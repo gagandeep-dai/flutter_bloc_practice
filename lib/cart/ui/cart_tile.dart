@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc_practice/cart/cart_bloc/cart_bloc.dart';
-import 'package:flutter_bloc_practice/home/home_bloc/home_bloc.dart';
 import 'package:flutter_bloc_practice/home/data_model/product_data_model.dart';
 
 class CartTile extends StatelessWidget {
